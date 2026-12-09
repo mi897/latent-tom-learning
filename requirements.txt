@@ -1,0 +1,7 @@
+# Projects 1.1 and 1.2 (CPU is fine)
+torch
+numpy
+matplotlib
+scikit-learn   # make_moons / make_swiss_roll datasets
+pytest
+# Project 1.3 (official Diffusion Policy repo) has its own environment; see module1/dp_pusht/
